@@ -52,13 +52,13 @@
                                 <h1 class="display-6 text-center">Sign Up For AttendEase</h1>
                             </div>
                             <hr class="my-4 border-3 border-secondary signup-divider">
-                            <form action="">
+                            <form action="php/signup.php">
                                 <div class="row">
-                                <div class="mb-4">
-                                    <label for="username" class="form-label">Username</label>
-                                    <input type="text" class="form-control" id="username" placeholder="Enter your username...">
+                                    <div class="mb-4">
+                                        <label for="username" class="form-label">Username</label>
+                                        <input type="text" class="form-control" id="username" placeholder="Enter your username...">
+                                    </div>
                                 </div>
-                            </div>
                                 <div class="row">
                                     <div class="mb-4">
                                         <label for="username" class="form-label">Email Address <span class="email-small">(University Email)</span></label>
@@ -74,7 +74,7 @@
                                 <div class="row">
                                     <div class="mb-4">
                                         <div class="form-check">
-                                            <input type="checkbox" class="form-check-input" id="toggle_pass">
+                                            <input type="checkbox" class="form-check-input" id="toggle_pass" onclick="togglePassword">
                                             <label for="toggle_pass" class="form-label">Show Password</label>
                                         </div>
                                     </div>
@@ -88,7 +88,7 @@
                             <hr class="my-4 border-3 border-secondary signup-divider">
                             <div class="row my-4">
                                 <div class="col-8 mx-auto d-grid mt-3">
-                                    <a href="login.html" class="logup d-grid">
+                                    <a href="index.html" class="logup d-grid">
                                         <button class="btn misc-buttons border-secondary">Log In</button>
                                     </a>
                                 </div>
