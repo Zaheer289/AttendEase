@@ -4,7 +4,7 @@
     
     //$database_host = "dbhost.cs.man.ac.uk";
     //$database_user = "r49769hf";
-    //$database_pass = "tkfITnXLCnAYhx+SRNE0QzbTmCueqpMh0ecayVJPWvw";
+    //$database_pass = "my_super_secret_password";
     //$database_name = "2024_comp10120_z10";
     
     $database_host = "localhost";
