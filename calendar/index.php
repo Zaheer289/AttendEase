@@ -22,7 +22,12 @@ else{
     <title>Calendar | AttendEase</title>
     <?php include("../php/template/header.php"); ?>
     <link rel="stylesheet" href="../css/calendar.css">
+<?php    
+if(isset($_COOKIE["darkMode"])){
+    echo '<link rel="stylesheet" id="darkstylesheet" href="../css/calendar_dark.css">';
+}
 
+?>
 </head>
 <body>
     <template id="class-ui">
