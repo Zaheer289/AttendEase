@@ -10,15 +10,15 @@ $port          = "3306";
 // $database_pass = "tkfITnXLCnAYhx+SRNE0QzbTmCueqpMh0ecayVJPWvw";
 // $database_name = "2024_comp10120_z10";
 
-// $database_host = "localhost";
-// $database_user = "root";
-// $database_pass = "password";
-// $database_name = "AttendEase";
-
 $database_host = "localhost";
 $database_user = "root";
-$database_pass = "new_password";
+$database_pass = "password";
 $database_name = "AttendEase";
+
+// $database_host = "localhost";
+// $database_user = "root";
+// $database_pass = "new_password";
+// $database_name = "AttendEase";
 
 //$database_host = "sql213.infinityfree.com";
 //$database_user = "if0_38217980";
