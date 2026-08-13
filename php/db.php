@@ -3,17 +3,13 @@ require_once 'classes/Database.php';
 // set up local variables to store the host, database name, username
 // and user password.
 
-$port          = "3306";
+$database_host = getenv('DB_HOST') ?: "localhost";
+$port          = getenv('DB_PORT') ?: "3306";
+$database_user = getenv('DB_USER') ?: "root";
+$database_pass = getenv('DB_PASS') ?: "";
+$database_name = getenv('DB_NAME') ?: "AttendEase";
 
-$database_host = "dbhost.cs.man.ac.uk";
-$database_user = "r49769hf";
-$database_pass = "tkfITnXLCnAYhx+SRNE0QzbTmCueqpMh0ecayVJPWvw";
-$database_name = "2024_comp10120_z10";
 
-// $database_host = "localhost";
-// $database_user = "root";
-// $database_pass = "password";
-// $database_name = "AttendEase";
 
 
 // try to create a mysql database connection using a new PDO object
